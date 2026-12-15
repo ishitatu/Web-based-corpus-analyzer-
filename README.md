@@ -400,6 +400,8 @@ Contributions are welcome! Please feel free to submit issues or pull requests.
 
 Download [WBCA Demo corpus.zip](https://github.com/ishitatu/Web-based-corpus-analyzer-/blob/main/WBCA%20Demo%20corpus.zip), unzip it, and load the `WBCA Demo corpus` folder in Plain text mode. The dataset contains 22 fictional psychology lectures and 6 fictional technology ethics lectures (approximately 7,000 words), in plain UTF-8 text without POS or lemma annotations. The synthetic texts are intended for software demonstrations, not empirical research. See `DATASET.md` in the ZIP for details.
 
+A POS-tagged version is also available: download [WBCA Demo corpus-tagged.zip](https://github.com/ishitatu/Web-based-corpus-analyzer-/blob/main/WBCA%20Demo%20corpus-tagged.zip), unzip it, and load the `WBCA Demo corpus-tagged` folder in Tagged mode. It contains the same 22 + 6 synthetic lectures in the `word_POSd_POSs_lemma` format (e.g., `errors_NNS_NOUN_error`), so that the lemma, POS, and POS-gram features can be tried without tagging the texts yourself.
+
 ## 📄 License
 
 The WBCA software is licensed under the MIT License. The synthetic demo texts are separately made available under CC0 1.0 Universal, to the extent rights are held.
